@@ -1,0 +1,23 @@
+version: "3.9"
+
+services:
+  web:
+    build: .
+    container_name: tunercast_web
+    ports:
+      - "3000:3000"
+    restart: always
+    depends_on:
+      - icecast
+
+  icecast:
+    image: moul/icecast
+    container_name: tunercast_icecast
+    environment:
+      - ICECAST_SOURCE_PASSWORD=sourcepass
+      - ICECAST_ADMIN_PASSWORD=adminpass
+      - ICECAST_RELAY_PASSWORD=relaypass
+      - ICECAST_PASSWORD=listenpass
+    ports:
+      - "8000:8000"
+    restart: always

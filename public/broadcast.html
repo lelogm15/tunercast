@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Broadcast</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><h1>Tunercast</h1></header>
+<main class="container">
+<h2>Transmisión</h2>
+<div class="stream-panels">
+  <div class="audio-panel">
+    <h3>Audio</h3>
+    <audio controls autoplay>
+      <source src="" type="audio/mpeg">
+      Tu navegador no soporta audio.
+    </audio>
+  </div>
+  <div class="video-panel">
+    <h3>Video</h3>
+    <video controls autoplay style="width:100%;background:#000">
+      <source src="" type="video/mp4">
+      Tu navegador no soporta video.
+    </video>
+  </div>
+</div>
+</main>
+<footer>Tunercast Preview</footer>
+<audio controls autoplay>
+  <source src="http://192.168.1.9:8000/DJwilly" type="audio/mpeg">
+</audio>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+<icecast>
+  <limits>
+    <clients>500</clients>
+  </limits>
+  <authentication>
+    <source-password>hackme</source-password>
+    <admin-user>admin</admin-user>
+    <admin-password>hackme</admin-password>
+  </authentication>
+  <hostname>localhost</hostname>
+  <listen-socket>
+    <port>8000</port>
+  </listen-socket>
+  <paths>
+    <basedir>/usr/share/icecast</basedir>
+  </paths>
+
+   <mount>
+      <mount-name>/stream</mount-name>
+   </mount>
+</icecast>
